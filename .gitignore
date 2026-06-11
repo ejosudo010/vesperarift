@@ -1,0 +1,15 @@
+.DS_Store
+DerivedData/
+build/
+.build/
+.swiftpm/
+
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+*.moved-aside
+*.perspectivev3
+.codex-*
+
+Marketing/**/*.mov
